@@ -1,0 +1,84 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    /* background-color: rgb(130, 188, 233); */
+    background: linear-gradient(rgb(130, 188, 233),pink);
+    color: white;
+}
+
+#profile-img{
+    width: 150px;
+    border: 5px solid pink;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    
+}
+h1, h2, h4, p{
+    text-shadow: 0px 0px 1px black;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#Elon-age{
+    background-color:#efb0c9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0px 10px 0px;
+
+}
+#Elon-date{
+    background-color:#efb0c9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0px;
+}
+.gift-section{
+    margin: 50px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+.gift-hint{
+    margin-top: 0px;
+}
+.gift-box{
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    border: 5px solid white;
+    border-radius: 10px;
+    background-image: url("gift-box.jpg");
+    background-size: cover;
+}
+#gift-box-happy:hover{
+    background-image: url("happy.webp");
+    background-size: cover;
+}
+#gift-box-hot:hover{
+    background-image: url("hot.webp");
+}
+#gift-box-genius:hover{
+    background-image: url("genius.webp");
+}
+#gift-box-badass:hover{
+    background-image: url("badass.webp");
+}
+#gift-box-cheers{
+    height: 200px;
+}
+#gift-box-cheers:hover{
+    background-image: url("cheers.webp");
+    height: 200px;
+}
+
+#footer{
+    width: 400px;
+    margin: 40px auto 20px;
+    font-style: italic;
+}
+#footer, a {
+    color: white;
+
+}
